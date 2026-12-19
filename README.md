@@ -1,38 +1,29 @@
-<div align="center">
+# Hi, I'm Mustansar 👋
 
-# Hi there, I'm Mustansar Ameer 👋
-### 👨‍💻 Software Engineer | IT Support Specialist | Python Developer
-📍 *Riyadh, Saudi Arabia (Transferable Iqama)*
+**IT Support & Operations Specialist** based in Riyadh, Saudi Arabia.
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=25F708&center=true&vCenter=true&width=500&lines=System+Initialized...;Loading+IT+Support+Modules...;Installing+Windows+%26+Linux...;Python+Automation+Ready.;Hire+Me!" alt="Typing SVG" /></a>
+I hold a **BS in Software Engineering (BSSE)** from The Islamia University of Bahawalpur (2025) and have 2+ years of hands-on experience supporting users, Windows systems, and office IT infrastructure. Alongside my support work, I build and learn with **Flutter & Dart**.
 
-</div>
+🌐 **Portfolio:** [mustansar840.github.io](https://mustansar840.github.io/)
 
+## What I do
 
-### 👨‍💻 Terminal: `mustansar@riyadh:~$`
+- 🛠️ **IT Support:** Windows 10/11, Microsoft 365, Active Directory (user accounts & password resets), hardware and network troubleshooting, printer/scanner support, and IT asset inventory
+- 📱 **Mobile development:** Flutter & Dart — building small, practical apps and improving with each project
+- 🐍 **Scripting:** Basic Python scripting for small automation tasks
 
-```bash
-# User Access Granted
-user@mustansar:~$ whoami
-> Software Engineer with expertise in IT Support, Hardware Troubleshooting & Automation.
+## Public project
 
-user@mustansar:~$ ./current_status.sh
-> 🔭 Role: IT Support Specialist / Desktop Engineer
-> ⚡ Superpower: Fixing Hardware, Installing OS (Linux/Windows) & Python Scripting
-> 🐧 OS Skill: sudo apt-get install solution
+- **[Maktaba](https://github.com/Mustansar840/Maktaba)** — a Flutter/Dart app for reading the Qur'an, with daily adhkar and Islamic tools
 
-user@mustansar:~$ ./contact
-> Email: mustansar.official.pk@gmail.com
-> Phone: +966 53 386 1091
+## Currently
 
-#🛠 Technical Skills
-# Loading Skill Matrix...
-_________________________________________________________________________________
-| 𝐂𝐀𝐓𝐄𝐆𝐎𝐑𝐘             |        𝐓𝐄𝐂𝐇𝐍𝐎𝐋𝐎𝐆𝐈𝐄𝐒                                   |
-|_______________________|________________________________________________________|
-| 𝐎𝐩𝐞𝐫𝐚𝐭𝐢𝐧𝐠 𝐒𝐲𝐬𝐭𝐞𝐦𝐬      | Windows 10/11, Linux (Ubuntu/Kali), MacOS              |
-| 𝐈𝐓 𝐒𝐮𝐩𝐩𝐨𝐫𝐭             | Hardware Repair, Printer Setup, Driver Fixes, Office365|
-| 𝐍𝐞𝐭𝐰𝐨𝐫𝐤𝐢𝐧𝐠            | TCP/IP, DNS, DHCP, WiFi Config, LAN Cabling             |
-| 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠          | Python (Automation), C++, SQL, HTML/CSS                 |
-| 𝐓𝐨𝐨𝐥𝐬                 | VS Code, Git/GitHub, MS Excel (Advanced), Photoshop     |
-|______________________|_________________________________________________________|
+- Working in IT support and operations in Riyadh (transferable iqama)
+- Improving my Flutter skills by shipping public projects
+- Open to IT Support / IT Operations opportunities in Saudi Arabia
+
+## Connect
+
+- 🌐 Portfolio: [mustansar840.github.io](https://mustansar840.github.io/)
+- 💼 LinkedIn: [mustansar-ameer-3b0a6a2b3](https://www.linkedin.com/in/mustansar-ameer-3b0a6a2b3)
+- 📧 Email: [mustansar.official.pk@gmail.com](mailto:mustansar.official.pk@gmail.com)
